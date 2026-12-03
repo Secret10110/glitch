@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Glitch Prank</title>
+<style>
+body {
+  background: black;
+  color: lime;
+  font-family: monospace;
+  text-align: center;
+  padding-top: 15vh;
+}
+h1 { font-size: 40px; }
+#timer { font-size: 70px; }
+</style>
+</head>
+<body>
+<h1>⚠ GLITCH MODE ⚠</h1>
+<h2>SIMULATED SCREEN ERROR</h2>
+<div id="timer">10</div>
+<p>Relax! This is just a prank 😄</p>
+
+<script>
+let seconds = 10;
+const timer = document.getElementById("timer");
+
+const countdown = setInterval(() => {
+  seconds--;
+  timer.textContent = seconds;
+
+  if (seconds <= 0) {
+    clearInterval(countdown);
+    document.body.innerHTML =
+      "<h1>GLITCH FIXED!</h1><p>Just a prank 😄</p>";
+  }
+}, 1000);
+</script>
+</body>
+</html>
