@@ -1,12 +1,121 @@
-<div style="font-size:9px; color:#ff5555; text-align:left; opacity:.8;">
-[ SYSTEM DIAGNOSTIC LOG ]
-ERR_001: Unexpected response detected
-ERR_002: System check incomplete
-ERR_003: Unknown process detected
-SECURITY STATUS: SIMULATION
-NETWORK STATUS: NOT AFFECTED
-FILE STATUS: SAFE
-DIAGNOSTIC MODE: ACTIVE
-WARNING: VISUAL EFFECT ONLY
-SYSTEM MONITOR: RUNNING
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>UNKNOWN SIGNAL</title>
+
+<style>
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: #050000;
+  color: #ff2020;
+  font-family: monospace;
+  text-align: center;
+  padding: 20px;
+  animation: pulse 2s infinite;
+}
+
+h1 {
+  font-size: clamp(35px, 8vw, 65px);
+  text-shadow: 0 0 10px red, 0 0 30px red;
+  animation: glitch .25s infinite;
+}
+
+h2 {
+  font-size: 27px;
+  letter-spacing: 4px;
+}
+
+.panel {
+  max-width: 750px;
+  margin: 25px auto;
+  padding: 20px;
+  border: 2px solid #ff1010;
+  background: #180000;
+  box-shadow: 0 0 20px #ff000077;
+}
+
+.big {
+  font-size: 32px;
+  font-weight: bold;
+}
+
+.small {
+  font-size: 10px;
+  line-height: 2;
+  text-align: left;
+  overflow-wrap: anywhere;
+}
+
+.blink {
+  animation: blink .7s infinite;
+}
+
+hr {
+  border: 1px solid #8b0000;
+}
+
+@keyframes blink {
+  50% { opacity: .15; }
+}
+
+@keyframes glitch {
+  0% { transform: translateX(0); }
+  25% { transform: translateX(2px); }
+  50% { transform: translateX(-2px); }
+  100% { transform: translateX(0); }
+}
+
+@keyframes pulse {
+  50% { background: #160000; }
+}
+</style>
+</head>
+
+<body>
+
+<h1>⚠ UNKNOWN SIGNAL ⚠</h1>
+
+<div class="panel">
+  <h2 class="blink">CRITICAL ALERT</h2>
+  <p class="big">SYSTEM ANOMALY</p>
+  <p>UNIDENTIFIED VISUAL SIGNAL DETECTED</p>
+  <hr>
+  <p class="small">
+    [DISPLAY] SIMULATION ACTIVE<br>
+    [NETWORK] NORMAL<br>
+    [FILES] SAFE<br>
+    [SYSTEM] UNMODIFIED<br>
+    [MONITOR] RUNNING<br>
+    [STATUS] VISUAL EFFECT ONLY
+  </p>
 </div>
+
+<h2 class="blink">⚠ WARNING ⚠</h2>
+
+<div class="panel">
+  <p class="big">SIGNAL LOST</p>
+  <p>CONNECTION TO VISUAL SIMULATION INTERRUPTED</p>
+  <hr>
+  <p class="small">
+    DIAGNOSTIC LOG 001<br>
+    VISUAL ENGINE INITIALIZED<br>
+    DISPLAY RESPONSE CHECKED<br>
+    ERROR EFFECT LOADED<br>
+    WARNING PANEL ACTIVE<br>
+    DIAGNOSTIC COMPLETE<br>
+    NO REAL SYSTEM CHANGES
+  </p>
+</div>
+
+<h1 class="blink">UNKNOWN ERROR</h1>
+
+<p style="font-size:10px;">
+HORROR TERMINAL // VISUAL SIMULATION
+</p>
+
+</body>
+</html>
