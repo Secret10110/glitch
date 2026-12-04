@@ -1,39 +1,77 @@
 <!DOCTYPE html>
 <html>
 <head>
-<title>Glitch Prank</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>System Alert</title>
 <style>
+* { box-sizing: border-box; }
+
 body {
-  background: black;
-  color: lime;
+  margin: 0;
+  min-height: 100vh;
+  background: #080000;
+  color: #ff2525;
   font-family: monospace;
+  overflow: auto;
   text-align: center;
-  padding-top: 15vh;
+  animation: flicker 2s infinite;
 }
-h1 { font-size: 40px; }
-#timer { font-size: 70px; }
+
+main {
+  padding: 12vh 15px 30px;
+}
+
+h1 {
+  font-size: clamp(32px, 8vw, 65px);
+  text-shadow: 3px 0 red, -3px 0 darkred;
+  animation: glitch .2s infinite;
+}
+
+.warning {
+  border: 2px solid red;
+  padding: 18px;
+  margin: 25px auto;
+  max-width: 650px;
+  background: #250000;
+  box-shadow: 0 0 25px #ff000055;
+}
+
+.line {
+  margin: 18px;
+  animation: blink 1s infinite;
+}
+
+@keyframes blink {
+  50% { opacity: .25; }
+}
+
+@keyframes glitch {
+  0% { transform: translateX(0); }
+  25% { transform: translateX(2px); }
+  50% { transform: translateX(-2px); }
+  100% { transform: translateX(0); }
+}
+
+@keyframes flicker {
+  0%, 100% { background: #080000; }
+  50% { background: #160000; }
+}
 </style>
 </head>
 <body>
-<h1>⚠ GLITCH MODE ⚠</h1>
-<h2>SIMULATED SCREEN ERROR</h2>
-<div id="timer">10</div>
-<p>Relax! This is just a prank 😄</p>
+<main>
+  <h1>⚠ SYSTEM FAILURE ⚠</h1>
 
-<script>
-let seconds = 10;
-const timer = document.getElementById("timer");
+  <div class="warning">
+    <h2>CRITICAL SYSTEM ALERT</h2>
+    <p class="line">!! SYSTEM WARNING DETECTED !!</p>
+    <p>UNEXPECTED ERROR</p>
+    <p>DIAGNOSTIC STATUS: UNKNOWN</p>
+    <p class="line">SYSTEM INTEGRITY CHECK...</p>
+  </div>
 
-const countdown = setInterval(() => {
-  seconds--;
-  timer.textContent = seconds;
-
-  if (seconds <= 0) {
-    clearInterval(countdown);
-    document.body.innerHTML =
-      "<h1>GLITCH FIXED!</h1><p>Just a prank 😄</p>";
-  }
-}, 1000);
-</script>
+  <p>RUNNING VISUAL SIMULATION</p>
+</main>
 </body>
 </html>
