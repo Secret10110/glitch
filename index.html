@@ -77,6 +77,8 @@ hr {
 
 <body>
 
+<main id="screen">
+
 <h1>⚠ UNKNOWN SIGNAL ⚠</h1>
 
 <div class="panel">
@@ -92,6 +94,14 @@ hr {
     [MONITOR] RUNNING<br>
     [STATUS] VISUAL EFFECT ONLY
   </p>
+</div>
+
+<div class="panel">
+  <h2 class="blink">⚠ CRITICAL WARNING ⚠</h2>
+  <h1>DO NOT CLOSE</h1>
+  <p class="big">VISUAL SYSTEM ALERT ACTIVE</p>
+  <p>PLEASE KEEP THIS WINDOW OPEN WHILE THE SIMULATION RUNS.</p>
+  <p class="small">AUTOMATIC RECOVERY PROCESS INITIALIZED...</p>
 </div>
 
 <h2 class="blink">⚠ WARNING ⚠</h2>
@@ -116,6 +126,21 @@ hr {
 <p style="font-size:10px;">
 HORROR TERMINAL // VISUAL SIMULATION
 </p>
+
+</main>
+
+<script>
+setTimeout(() => {
+  document.body.innerHTML = `
+    <h1 style="color:lime;text-align:center;margin-top:20vh">
+      SYSTEM RESTORED
+    </h1>
+    <p style="color:white;text-align:center">
+      Simulation complete.
+    </p>
+  `;
+}, 20000);
+</script>
 
 </body>
 </html>
