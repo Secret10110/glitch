@@ -1,145 +1,111 @@
+
 <!DOCTYPE html>
 <html>
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>UNKNOWN SIGNAL</title>
-
 <style>
 * { box-sizing: border-box; }
 
 body {
   margin: 0;
-  background: #050000;
+  min-height: 100vh;
+  background: #080000;
   color: #ff2020;
   font-family: monospace;
   text-align: center;
   padding: 20px;
-  animation: pulse 2s infinite;
+  animation: pulse 1.5s infinite;
 }
 
 h1 {
   font-size: clamp(35px, 8vw, 65px);
-  text-shadow: 0 0 10px red, 0 0 30px red;
+  text-shadow: 0 0 12px red, 0 0 30px red;
   animation: glitch .25s infinite;
-}
-
-h2 {
-  font-size: 27px;
-  letter-spacing: 4px;
 }
 
 .panel {
   max-width: 750px;
   margin: 25px auto;
-  padding: 20px;
-  border: 2px solid #ff1010;
-  background: #180000;
-  box-shadow: 0 0 20px #ff000077;
+  padding: 22px;
+  border: 2px solid red;
+  background: #190000;
+  box-shadow: 0 0 25px #ff000077;
 }
 
-.big {
-  font-size: 32px;
-  font-weight: bold;
-}
-
+.big { font-size: 30px; font-weight: bold; }
 .small {
   font-size: 10px;
   line-height: 2;
   text-align: left;
-  overflow-wrap: anywhere;
 }
-
-.blink {
-  animation: blink .7s infinite;
-}
-
-hr {
-  border: 1px solid #8b0000;
-}
+.blink { animation: blink .7s infinite; }
 
 @keyframes blink {
-  50% { opacity: .15; }
+  50% { opacity: .2; }
 }
-
 @keyframes glitch {
-  0% { transform: translateX(0); }
   25% { transform: translateX(2px); }
   50% { transform: translateX(-2px); }
-  100% { transform: translateX(0); }
 }
-
 @keyframes pulse {
-  50% { background: #160000; }
+  50% { background: #190000; }
 }
 </style>
 </head>
-
 <body>
 
 <main id="screen">
+  <h1>⚠ UNKNOWN SIGNAL ⚠</h1>
 
-<h1>⚠ UNKNOWN SIGNAL ⚠</h1>
+  <div class="panel">
+    <h2 class="blink">CRITICAL ALERT</h2>
+    <p class="big">SYSTEM ANOMALY</p>
+    <p>UNIDENTIFIED VISUAL SIGNAL DETECTED</p>
+    <p class="small">
+      DISPLAY STATUS: ACTIVE<br>
+      NETWORK STATUS: NORMAL<br>
+      FILE STATUS: SAFE<br>
+      SYSTEM STATUS: UNMODIFIED
+    </p>
+  </div>
 
-<div class="panel">
-  <h2 class="blink">CRITICAL ALERT</h2>
-  <p class="big">SYSTEM ANOMALY</p>
-  <p>UNIDENTIFIED VISUAL SIGNAL DETECTED</p>
-  <hr>
-  <p class="small">
-    [DISPLAY] SIMULATION ACTIVE<br>
-    [NETWORK] NORMAL<br>
-    [FILES] SAFE<br>
-    [SYSTEM] UNMODIFIED<br>
-    [MONITOR] RUNNING<br>
-    [STATUS] VISUAL EFFECT ONLY
-  </p>
-</div>
+  <div class="panel">
+    <h1 class="blink">DO NOT CLOSE</h1>
+    <p class="big">THIS WINDOW</p>
+    <p>PLEASE KEEP THIS WINDOW OPEN WHILE THE VISUAL SIMULATION RUNS.</p>
+    <p class="small">AUTOMATIC VISUAL RECOVERY INITIALIZED...</p>
+  </div>
 
-<div class="panel">
-  <h2 class="blink">⚠ CRITICAL WARNING ⚠</h2>
-  <h1>DO NOT CLOSE</h1>
-  <p class="big">VISUAL SYSTEM ALERT ACTIVE</p>
-  <p>PLEASE KEEP THIS WINDOW OPEN WHILE THE SIMULATION RUNS.</p>
-  <p class="small">AUTOMATIC RECOVERY PROCESS INITIALIZED...</p>
-</div>
-
-<h2 class="blink">⚠ WARNING ⚠</h2>
-
-<div class="panel">
-  <p class="big">SIGNAL LOST</p>
-  <p>CONNECTION TO VISUAL SIMULATION INTERRUPTED</p>
-  <hr>
-  <p class="small">
-    DIAGNOSTIC LOG 001<br>
-    VISUAL ENGINE INITIALIZED<br>
-    DISPLAY RESPONSE CHECKED<br>
-    ERROR EFFECT LOADED<br>
-    WARNING PANEL ACTIVE<br>
-    DIAGNOSTIC COMPLETE<br>
-    NO REAL SYSTEM CHANGES
-  </p>
-</div>
-
-<h1 class="blink">UNKNOWN ERROR</h1>
-
-<p style="font-size:10px;">
-HORROR TERMINAL // VISUAL SIMULATION
-</p>
-
+  <div class="panel">
+    <h2 class="blink">⚠ WARNING ⚠</h2>
+    <p class="big">UNKNOWN ERROR</p>
+    <p class="small">
+      [001] DISPLAY CHECK<br>
+      [002] VISUAL ENGINE ACTIVE<br>
+      [003] DIAGNOSTIC RUNNING<br>
+      [004] INTERFACE CHECK COMPLETE<br>
+      [005] NO FILES MODIFIED<br>
+      [006] SIMULATION ACTIVE
+    </p>
+  </div>
 </main>
 
 <script>
-setTimeout(() => {
-  document.body.innerHTML = `
-    <h1 style="color:lime;text-align:center;margin-top:20vh">
-      SYSTEM RESTORED
-    </h1>
-    <p style="color:white;text-align:center">
-      Simulation complete.
-    </p>
-  `;
-}, 20000);
+window.addEventListener("DOMContentLoaded", () => {
+  setTimeout(() => {
+    document.body.innerHTML = `
+      <div style="margin-top:20vh;text-align:center">
+        <h1 style="color:lime;text-shadow:0 0 20px lime">
+          SYSTEM RESTORED
+        </h1>
+        <h2 style="color:white">VISUAL SIMULATION COMPLETE</h2>
+      </div>
+    `;
+    document.body.style.background = "#050505";
+  }, 20000);
+});
 </script>
 
 </body>
